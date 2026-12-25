@@ -1,0 +1,9 @@
+{
+  "cases": 3000,
+  "correct": 3000,
+  "searches": 260,
+  "witnesses": 260,
+  "textCases": 33,
+  "adaptive": 130,
+  "episodes": 150
+}

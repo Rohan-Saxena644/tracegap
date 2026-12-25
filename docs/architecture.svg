@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 360" role="img" aria-labelledby="title">
+<title id="title">TraceGap architecture from prediction through local diagnosis, worker search, and follow-up exercises</title>
+<defs><marker id="arrow" viewBox="0 0 12 12" markerWidth="7" markerHeight="7" refX="10" refY="6" orient="auto"><path fill="#b6a7ef" d="M0 0l12 6L0 12z"/></marker></defs>
+<rect width="1000" height="360" rx="22" fill="#121521"/>
+<g fill="none" stroke="#b6a7ef" stroke-width="2" marker-end="url(#arrow)">
+<path d="M294 88H370"/><path d="M629 88H704"/><path d="M832 128V232"/><path d="M500 128V232"/><path d="M164 128V232"/><path d="M705 274H630"/>
+</g>
+<g fill="#222039" stroke="#665590" stroke-width="2">
+<rect x="36" y="48" width="258" height="80" rx="11"/><rect x="371" y="48" width="258" height="80" rx="11"/><rect x="705" y="48" width="258" height="80" rx="11"/>
+<rect x="36" y="233" width="258" height="80" rx="11"/><rect x="371" y="233" width="258" height="80" rx="11"/><rect x="705" y="233" width="258" height="80" rx="11"/>
+</g>
+<g text-anchor="middle" fill="#f2edff" font-family="system-ui,sans-serif" font-size="19" font-weight="700">
+<text x="165" y="83">Prediction workbench</text><text x="500" y="83">TypeScript execution</text><text x="834" y="83">Hybrid diagnosis</text>
+<text x="165" y="268">Learning history</text><text x="500" y="268">Adaptive &amp; transfer</text><text x="834" y="268">Counterexample worker</text>
+</g>
+<g text-anchor="middle" fill="#c9c5dd" font-family="system-ui,sans-serif" font-size="15">
+<text x="165" y="108">Input, replay, local reasoning</text><text x="500" y="108">Reference + variant checkpoints</text><text x="834" y="108">Trace evidence + Naive Bayes</text>
+<text x="165" y="293">Bounded browser storage</text><text x="500" y="293">Observable question selection</text><text x="834" y="293">Bounded search + shrinking</text>
+</g>
+</svg>

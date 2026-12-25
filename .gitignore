@@ -1,0 +1,46 @@
+# Dependencies, build output, and local reports
+node_modules/
+dist/
+playwright-report/
+test-results/
+coverage/
+release/
+demo/raw/
+demo/tracegap.mp4
+demo/ffprobe.json
+
+# Environment files and credentials
+.env
+.env.*
+*.env
+*.env.*
+.envrc
+*.local
+.npmrc
+.netrc
+.git-credentials
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+*.jks
+id_rsa*
+id_ed25519*
+credentials.json
+service-account*.json
+secrets.*
+secrets/
+.ssh/
+.aws/
+.vercel/
+.netlify/
+
+# Machine-specific workspace metadata
+/.agents/
+/.codex/
+/.vscode/
+/.idea/
+/.zed/
+.DS_Store
+*.log

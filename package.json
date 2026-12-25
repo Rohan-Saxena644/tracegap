@@ -1,0 +1,36 @@
+{
+  "name": "tracegap",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "test": "vitest run tests/core.test.ts",
+    "test:browser": "playwright test",
+    "train": "node training/train.ts",
+    "benchmark": "node benchmarks/run.ts && node benchmarks/chart.ts",
+    "test:dom": "node --experimental-vm-modules tests/production-dom.mjs",
+    "capture": "node demo/capture.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "0.468.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.1",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "fast-check": "4.11.0",
+    "jsdom": "^24.1.0",
+    "typescript": "5.9.3",
+    "vite": "8.4.5",
+    "vitest": "5.1.2"
+  },
+  "overrides": {
+    "ws": "8.23.0",
+    "form-data": "4.0.6"
+  }
+}

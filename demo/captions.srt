@@ -1,0 +1,64 @@
+1
+00:00:00,600 --> 00:00:06,500
+AI can write code for you.
+
+2
+00:00:06,500 --> 00:00:14,500
+But passing a test doesn't mean
+you understand the algorithm.
+
+3
+00:00:15,000 --> 00:00:26,000
+Where should the left boundary move
+after comparing the midpoint with the target?
+
+4
+00:00:26,000 --> 00:00:39,000
+TraceGap compares your mental model
+with real program execution.
+
+5
+00:00:40,000 --> 00:00:49,800
+Local machine learning interprets
+the student's explanation.
+
+6
+00:00:49,800 --> 00:00:59,800
+Execution evidence constrains the diagnosis.
+
+7
+00:01:00,000 --> 00:01:15,000
+TraceGap searches for a small input
+that exposes the misunderstanding.
+
+8
+00:01:15,000 --> 00:01:34,800
+The variant keeps the checked midpoint.
+On this input, the same interval repeats.
+
+9
+00:01:35,000 --> 00:01:47,500
+The next question is selected
+to distinguish plausible hypotheses.
+
+10
+00:01:47,500 --> 00:01:59,800
+Understanding is checked on a new example.
+
+11
+00:02:00,000 --> 00:02:19,800
+The same laboratory tests queue reasoning
+and sliding-window accounting.
+
+12
+00:02:20,000 --> 00:02:39,800
+Deterministic execution. Local machine learning.
+Reproducible evidence.
+
+13
+00:02:40,000 --> 00:02:44,500
+Don't just get the answer.
+
+14
+00:02:44,500 --> 00:02:50,000
+Understand why it works.

@@ -1,0 +1,3663 @@
+{
+  "methodology": {
+    "revision": null,
+    "sourceFingerprint": "21de4043eee1f2deb929441b7dc0d54a6ef590260f496c073f6b6e1e4b6297ca",
+    "node": "v26.13.1",
+    "platform": "linux x64",
+    "cpu": "13th Gen Intel(R) Core(TM) i7-13620H",
+    "logicalCores": 16,
+    "seed": 4021,
+    "bounds": {
+      "seed": 4021,
+      "maxCandidates": 4000,
+      "maxMs": 850
+    },
+    "traceWarmup": 30,
+    "traceCasesPerLab": 1000,
+    "randomArrayAndGraphSizes": "2–6",
+    "simulationQuestionCap": 6
+  },
+  "correctness": [
+    {
+      "kind": "binary",
+      "cases": 1000,
+      "failures": [],
+      "traceMs": {
+        "n": 1000,
+        "median": 0.00406050000000846,
+        "p95": 0.008824000000004162
+      },
+      "replayReadMs": {
+        "n": 1000,
+        "median": 0.00015199999999992997,
+        "p95": 0.0003330000000119071
+      },
+      "traceLength": {
+        "n": 1000,
+        "median": 5,
+        "p95": 8
+      },
+      "traceBytes": {
+        "n": 1000,
+        "median": 1554,
+        "p95": 2600
+      }
+    },
+    {
+      "kind": "bfs",
+      "cases": 1000,
+      "failures": [],
+      "traceMs": {
+        "n": 1000,
+        "median": 0.009837499999996169,
+        "p95": 0.030231000000000563
+      },
+      "replayReadMs": {
+        "n": 1000,
+        "median": 0.00015700000000151704,
+        "p95": 0.00022699999999531428
+      },
+      "traceLength": {
+        "n": 1000,
+        "median": 6,
+        "p95": 14
+      },
+      "traceBytes": {
+        "n": 1000,
+        "median": 2891,
+        "p95": 7388
+      }
+    },
+    {
+      "kind": "window",
+      "cases": 1000,
+      "failures": [],
+      "traceMs": {
+        "n": 1000,
+        "median": 0.0030080000000083373,
+        "p95": 0.006000000000000227
+      },
+      "replayReadMs": {
+        "n": 1000,
+        "median": 0.00013599999999769352,
+        "p95": 0.00017400000000122873
+      },
+      "traceLength": {
+        "n": 1000,
+        "median": 3,
+        "p95": 6
+      },
+      "traceBytes": {
+        "n": 1000,
+        "median": 1224,
+        "p95": 2565
+      }
+    }
+  ],
+  "textEvaluation": {
+    "train": 81,
+    "heldOut": 33,
+    "artifactBytes": 137338,
+    "keyword": {
+      "n": 33,
+      "correct": 8,
+      "accuracy": 0.24242424242424243,
+      "macroF1": 0.3125,
+      "perClass": [
+        {
+          "label": "left-mid",
+          "support": 2,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        },
+        {
+          "label": "right-mid",
+          "support": 2,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        },
+        {
+          "label": "wrong-half",
+          "support": 2,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        },
+        {
+          "label": "last-candidate",
+          "support": 2,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        },
+        {
+          "label": "unsorted",
+          "support": 2,
+          "precision": 1,
+          "recall": 0.5,
+          "f1": 0.6666666666666666
+        },
+        {
+          "label": "stack",
+          "support": 2,
+          "precision": 1,
+          "recall": 0.5,
+          "f1": 0.6666666666666666
+        },
+        {
+          "label": "flat-distance",
+          "support": 2,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        },
+        {
+          "label": "forget-discovered",
+          "support": 2,
+          "precision": 1,
+          "recall": 0.5,
+          "f1": 0.6666666666666666
+        },
+        {
+          "label": "overwrite",
+          "support": 2,
+          "precision": 1,
+          "recall": 0.5,
+          "f1": 0.6666666666666666
+        },
+        {
+          "label": "omit-outgoing",
+          "support": 2,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        },
+        {
+          "label": "off-window",
+          "support": 2,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        },
+        {
+          "label": "zero-best",
+          "support": 2,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        {
+          "label": "early-best",
+          "support": 2,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        },
+        {
+          "label": "correct",
+          "support": 3,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        },
+        {
+          "label": "ambiguous",
+          "support": 2,
+          "precision": 1,
+          "recall": 0.5,
+          "f1": 0.6666666666666666
+        },
+        {
+          "label": "unrelated",
+          "support": 2,
+          "precision": 1,
+          "recall": 0.5,
+          "f1": 0.6666666666666666
+        }
+      ],
+      "matrix": {
+        "abstain": {
+          "abstain": 0,
+          "ambiguous": 0,
+          "correct": 0,
+          "early-best": 0,
+          "flat-distance": 0,
+          "forget-discovered": 0,
+          "last-candidate": 0,
+          "left-mid": 0,
+          "off-window": 0,
+          "omit-outgoing": 0,
+          "overwrite": 0,
+          "right-mid": 0,
+          "stack": 0,
+          "unrelated": 0,
+          "unsorted": 0,
+          "wrong-half": 0,
+          "zero-best": 0
+        },
+        "ambiguous": {
+          "abstain": 1,
+          "ambiguous": 1,
+          "correct": 0,
+          "early-best": 0,
+          "flat-distance": 0,
+          "forget-discovered": 0,
+          "last-candidate": 0,
+          "left-mid": 0,
+          "off-window": 0,
+          "omit-outgoing": 0,
+          "overwrite": 0,
+          "right-mid": 0,
+          "stack": 0,
+          "unrelated": 0,
+          "unsorted": 0,
+          "wrong-half": 0,
+          "zero-best": 0
+        },
+        "correct": {
+          "abstain": 3,
+          "ambiguous": 0,
+          "correct": 0,
+          "early-best": 0,
+          "flat-distance": 0,
+          "forget-discovered": 0,
+          "last-candidate": 0,
+          "left-mid": 0,
+          "off-window": 0,
+          "omit-outgoing": 0,
+          "overwrite": 0,
+          "right-mid": 0,
+          "stack": 0,
+          "unrelated": 0,
+          "unsorted": 0,
+          "wrong-half": 0,
+          "zero-best": 0
+        },
+        "early-best": {
+          "abstain": 2,
+          "ambiguous": 0,
+          "correct": 0,
+          "early-best": 0,
+          "flat-distance": 0,
+          "forget-discovered": 0,
+          "last-candidate": 0,
+          "left-mid": 0,
+          "off-window": 0,
+          "omit-outgoing": 0,
+          "overwrite": 0,
+          "right-mid": 0,
+          "stack": 0,
+          "unrelated": 0,
+          "unsorted": 0,
+          "wrong-half": 0,
+          "zero-best": 0
+        },
+        "flat-distance": {
+          "abstain": 2,
+          "ambiguous": 0,
+          "correct": 0,
+          "early-best": 0,
+          "flat-distance": 0,
+          "forget-discovered": 0,
+          "last-candidate": 0,
+          "left-mid": 0,
+          "off-window": 0,
+          "omit-outgoing": 0,
+          "overwrite": 0,
+          "right-mid": 0,
+          "stack": 0,
+          "unrelated": 0,
+          "unsorted": 0,
+          "wrong-half": 0,
+          "zero-best": 0
+        },
+        "forget-discovered": {
+          "abstain": 1,
+          "ambiguous": 0,
+          "correct": 0,
+          "early-best": 0,
+          "flat-distance": 0,
+          "forget-discovered": 1,
+          "last-candidate": 0,
+          "left-mid": 0,
+          "off-window": 0,
+          "omit-outgoing": 0,
+          "overwrite": 0,
+          "right-mid": 0,
+          "stack": 0,
+          "unrelated": 0,
+          "unsorted": 0,
+          "wrong-half": 0,
+          "zero-best": 0
+        },
+        "last-candidate": {
+          "abstain": 2,
+          "ambiguous": 0,
+          "correct": 0,
+          "early-best": 0,
+          "flat-distance": 0,
+          "forget-discovered": 0,
+          "last-candidate": 0,
+          "left-mid": 0,
+          "off-window": 0,
+          "omit-outgoing": 0,
+          "overwrite": 0,
+          "right-mid": 0,
+          "stack": 0,
+          "unrelated": 0,
+          "unsorted": 0,
+          "wrong-half": 0,
+          "zero-best": 0
+        },
+        "left-mid": {
+          "abstain": 2,
+          "ambiguous": 0,
+          "correct": 0,
+          "early-best": 0,
+          "flat-distance": 0,
+          "forget-discovered": 0,
+          "last-candidate": 0,
+          "left-mid": 0,
+          "off-window": 0,
+          "omit-outgoing": 0,
+          "overwrite": 0,
+          "right-mid": 0,
+          "stack": 0,
+          "unrelated": 0,
+          "unsorted": 0,
+          "wrong-half": 0,
+          "zero-best": 0
+        },
+        "off-window": {
+          "abstain": 2,
+          "ambiguous": 0,
+          "correct": 0,
+          "early-best": 0,
+          "flat-distance": 0,
+          "forget-discovered": 0,
+          "last-candidate": 0,
+          "left-mid": 0,
+          "off-window": 0,
+          "omit-outgoing": 0,
+          "overwrite": 0,
+          "right-mid": 0,
+          "stack": 0,
+          "unrelated": 0,
+          "unsorted": 0,
+          "wrong-half": 0,
+          "zero-best": 0
+        },
+        "omit-outgoing": {
+          "abstain": 2,
+          "ambiguous": 0,
+          "correct": 0,
+          "early-best": 0,
+          "flat-distance": 0,
+          "forget-discovered": 0,
+          "last-candidate": 0,
+          "left-mid": 0,
+          "off-window": 0,
+          "omit-outgoing": 0,
+          "overwrite": 0,
+          "right-mid": 0,
+          "stack": 0,
+          "unrelated": 0,
+          "unsorted": 0,
+          "wrong-half": 0,
+          "zero-best": 0
+        },
+        "overwrite": {
+          "abstain": 1,
+          "ambiguous": 0,
+          "correct": 0,
+          "early-best": 0,
+          "flat-distance": 0,
+          "forget-discovered": 0,
+          "last-candidate": 0,
+          "left-mid": 0,
+          "off-window": 0,
+          "omit-outgoing": 0,
+          "overwrite": 1,
+          "right-mid": 0,
+          "stack": 0,
+          "unrelated": 0,
+          "unsorted": 0,
+          "wrong-half": 0,
+          "zero-best": 0
+        },
+        "right-mid": {
+          "abstain": 2,
+          "ambiguous": 0,
+          "correct": 0,
+          "early-best": 0,
+          "flat-distance": 0,
+          "forget-discovered": 0,
+          "last-candidate": 0,
+          "left-mid": 0,
+          "off-window": 0,
+          "omit-outgoing": 0,
+          "overwrite": 0,
+          "right-mid": 0,
+          "stack": 0,
+          "unrelated": 0,
+          "unsorted": 0,
+          "wrong-half": 0,
+          "zero-best": 0
+        },
+        "stack": {
+          "abstain": 1,
+          "ambiguous": 0,
+          "correct": 0,
+          "early-best": 0,
+          "flat-distance": 0,
+          "forget-discovered": 0,
+          "last-candidate": 0,
+          "left-mid": 0,
+          "off-window": 0,
+          "omit-outgoing": 0,
+          "overwrite": 0,
+          "right-mid": 0,
+          "stack": 1,
+          "unrelated": 0,
+          "unsorted": 0,
+          "wrong-half": 0,
+          "zero-best": 0
+        },
+        "unrelated": {
+          "abstain": 1,
+          "ambiguous": 0,
+          "correct": 0,
+          "early-best": 0,
+          "flat-distance": 0,
+          "forget-discovered": 0,
+          "last-candidate": 0,
+          "left-mid": 0,
+          "off-window": 0,
+          "omit-outgoing": 0,
+          "overwrite": 0,
+          "right-mid": 0,
+          "stack": 0,
+          "unrelated": 1,
+          "unsorted": 0,
+          "wrong-half": 0,
+          "zero-best": 0
+        },
+        "unsorted": {
+          "abstain": 1,
+          "ambiguous": 0,
+          "correct": 0,
+          "early-best": 0,
+          "flat-distance": 0,
+          "forget-discovered": 0,
+          "last-candidate": 0,
+          "left-mid": 0,
+          "off-window": 0,
+          "omit-outgoing": 0,
+          "overwrite": 0,
+          "right-mid": 0,
+          "stack": 0,
+          "unrelated": 0,
+          "unsorted": 1,
+          "wrong-half": 0,
+          "zero-best": 0
+        },
+        "wrong-half": {
+          "abstain": 2,
+          "ambiguous": 0,
+          "correct": 0,
+          "early-best": 0,
+          "flat-distance": 0,
+          "forget-discovered": 0,
+          "last-candidate": 0,
+          "left-mid": 0,
+          "off-window": 0,
+          "omit-outgoing": 0,
+          "overwrite": 0,
+          "right-mid": 0,
+          "stack": 0,
+          "unrelated": 0,
+          "unsorted": 0,
+          "wrong-half": 0,
+          "zero-best": 0
+        },
+        "zero-best": {
+          "abstain": 0,
+          "ambiguous": 0,
+          "correct": 0,
+          "early-best": 0,
+          "flat-distance": 0,
+          "forget-discovered": 0,
+          "last-candidate": 0,
+          "left-mid": 0,
+          "off-window": 0,
+          "omit-outgoing": 0,
+          "overwrite": 0,
+          "right-mid": 0,
+          "stack": 0,
+          "unrelated": 0,
+          "unsorted": 0,
+          "wrong-half": 0,
+          "zero-best": 2
+        }
+      }
+    },
+    "learned": {
+      "n": 33,
+      "correct": 9,
+      "accuracy": 0.2727272727272727,
+      "macroF1": 0.2409722222222222,
+      "perClass": [
+        {
+          "label": "left-mid",
+          "support": 2,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        },
+        {
+          "label": "right-mid",
+          "support": 2,
+          "precision": 0.3333333333333333,
+          "recall": 0.5,
+          "f1": 0.4
+        },
+        {
+          "label": "wrong-half",
+          "support": 2,
+          "precision": 0.5,
+          "recall": 1,
+          "f1": 0.6666666666666666
+        },
+        {
+          "label": "last-candidate",
+          "support": 2,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        },
+        {
+          "label": "unsorted",
+          "support": 2,
+          "precision": 0.25,
+          "recall": 0.5,
+          "f1": 0.3333333333333333
+        },
+        {
+          "label": "stack",
+          "support": 2,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        },
+        {
+          "label": "flat-distance",
+          "support": 2,
+          "precision": 1,
+          "recall": 0.5,
+          "f1": 0.6666666666666666
+        },
+        {
+          "label": "forget-discovered",
+          "support": 2,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        },
+        {
+          "label": "overwrite",
+          "support": 2,
+          "precision": 0.3333333333333333,
+          "recall": 0.5,
+          "f1": 0.4
+        },
+        {
+          "label": "omit-outgoing",
+          "support": 2,
+          "precision": 0.14285714285714285,
+          "recall": 0.5,
+          "f1": 0.22222222222222224
+        },
+        {
+          "label": "off-window",
+          "support": 2,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        },
+        {
+          "label": "zero-best",
+          "support": 2,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        },
+        {
+          "label": "early-best",
+          "support": 2,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        },
+        {
+          "label": "correct",
+          "support": 3,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        },
+        {
+          "label": "ambiguous",
+          "support": 2,
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1": 0.5
+        },
+        {
+          "label": "unrelated",
+          "support": 2,
+          "precision": 1,
+          "recall": 0.5,
+          "f1": 0.6666666666666666
+        }
+      ],
+      "matrix": {
+        "ambiguous": {
+          "ambiguous": 1,
+          "correct": 0,
+          "early-best": 0,
+          "flat-distance": 0,
+          "forget-discovered": 0,
+          "last-candidate": 0,
+          "left-mid": 0,
+          "off-window": 0,
+          "omit-outgoing": 0,
+          "overwrite": 0,
+          "right-mid": 0,
+          "stack": 0,
+          "unrelated": 0,
+          "unsorted": 1,
+          "wrong-half": 0,
+          "zero-best": 0
+        },
+        "correct": {
+          "ambiguous": 0,
+          "correct": 0,
+          "early-best": 1,
+          "flat-distance": 0,
+          "forget-discovered": 0,
+          "last-candidate": 0,
+          "left-mid": 1,
+          "off-window": 0,
+          "omit-outgoing": 1,
+          "overwrite": 0,
+          "right-mid": 0,
+          "stack": 0,
+          "unrelated": 0,
+          "unsorted": 0,
+          "wrong-half": 0,
+          "zero-best": 0
+        },
+        "early-best": {
+          "ambiguous": 0,
+          "correct": 0,
+          "early-best": 0,
+          "flat-distance": 0,
+          "forget-discovered": 0,
+          "last-candidate": 0,
+          "left-mid": 0,
+          "off-window": 0,
+          "omit-outgoing": 1,
+          "overwrite": 0,
+          "right-mid": 0,
+          "stack": 1,
+          "unrelated": 0,
+          "unsorted": 0,
+          "wrong-half": 0,
+          "zero-best": 0
+        },
+        "flat-distance": {
+          "ambiguous": 0,
+          "correct": 0,
+          "early-best": 0,
+          "flat-distance": 1,
+          "forget-discovered": 0,
+          "last-candidate": 0,
+          "left-mid": 0,
+          "off-window": 0,
+          "omit-outgoing": 0,
+          "overwrite": 1,
+          "right-mid": 0,
+          "stack": 0,
+          "unrelated": 0,
+          "unsorted": 0,
+          "wrong-half": 0,
+          "zero-best": 0
+        },
+        "forget-discovered": {
+          "ambiguous": 0,
+          "correct": 0,
+          "early-best": 0,
+          "flat-distance": 0,
+          "forget-discovered": 0,
+          "last-candidate": 0,
+          "left-mid": 1,
+          "off-window": 1,
+          "omit-outgoing": 0,
+          "overwrite": 0,
+          "right-mid": 0,
+          "stack": 0,
+          "unrelated": 0,
+          "unsorted": 0,
+          "wrong-half": 0,
+          "zero-best": 0
+        },
+        "last-candidate": {
+          "ambiguous": 0,
+          "correct": 0,
+          "early-best": 0,
+          "flat-distance": 0,
+          "forget-discovered": 0,
+          "last-candidate": 0,
+          "left-mid": 0,
+          "off-window": 0,
+          "omit-outgoing": 1,
+          "overwrite": 0,
+          "right-mid": 1,
+          "stack": 0,
+          "unrelated": 0,
+          "unsorted": 0,
+          "wrong-half": 0,
+          "zero-best": 0
+        },
+        "left-mid": {
+          "ambiguous": 0,
+          "correct": 0,
+          "early-best": 0,
+          "flat-distance": 0,
+          "forget-discovered": 0,
+          "last-candidate": 0,
+          "left-mid": 0,
+          "off-window": 1,
+          "omit-outgoing": 0,
+          "overwrite": 0,
+          "right-mid": 1,
+          "stack": 0,
+          "unrelated": 0,
+          "unsorted": 0,
+          "wrong-half": 0,
+          "zero-best": 0
+        },
+        "off-window": {
+          "ambiguous": 0,
+          "correct": 0,
+          "early-best": 0,
+          "flat-distance": 0,
+          "forget-discovered": 0,
+          "last-candidate": 0,
+          "left-mid": 1,
+          "off-window": 0,
+          "omit-outgoing": 1,
+          "overwrite": 0,
+          "right-mid": 0,
+          "stack": 0,
+          "unrelated": 0,
+          "unsorted": 0,
+          "wrong-half": 0,
+          "zero-best": 0
+        },
+        "omit-outgoing": {
+          "ambiguous": 0,
+          "correct": 0,
+          "early-best": 0,
+          "flat-distance": 0,
+          "forget-discovered": 0,
+          "last-candidate": 0,
+          "left-mid": 0,
+          "off-window": 0,
+          "omit-outgoing": 1,
+          "overwrite": 0,
+          "right-mid": 0,
+          "stack": 0,
+          "unrelated": 0,
+          "unsorted": 1,
+          "wrong-half": 0,
+          "zero-best": 0
+        },
+        "overwrite": {
+          "ambiguous": 0,
+          "correct": 0,
+          "early-best": 0,
+          "flat-distance": 0,
+          "forget-discovered": 0,
+          "last-candidate": 0,
+          "left-mid": 0,
+          "off-window": 0,
+          "omit-outgoing": 0,
+          "overwrite": 1,
+          "right-mid": 0,
+          "stack": 0,
+          "unrelated": 0,
+          "unsorted": 0,
+          "wrong-half": 1,
+          "zero-best": 0
+        },
+        "right-mid": {
+          "ambiguous": 0,
+          "correct": 0,
+          "early-best": 0,
+          "flat-distance": 0,
+          "forget-discovered": 0,
+          "last-candidate": 0,
+          "left-mid": 0,
+          "off-window": 0,
+          "omit-outgoing": 1,
+          "overwrite": 0,
+          "right-mid": 1,
+          "stack": 0,
+          "unrelated": 0,
+          "unsorted": 0,
+          "wrong-half": 0,
+          "zero-best": 0
+        },
+        "stack": {
+          "ambiguous": 0,
+          "correct": 0,
+          "early-best": 1,
+          "flat-distance": 0,
+          "forget-discovered": 0,
+          "last-candidate": 0,
+          "left-mid": 0,
+          "off-window": 0,
+          "omit-outgoing": 0,
+          "overwrite": 1,
+          "right-mid": 0,
+          "stack": 0,
+          "unrelated": 0,
+          "unsorted": 0,
+          "wrong-half": 0,
+          "zero-best": 0
+        },
+        "unrelated": {
+          "ambiguous": 0,
+          "correct": 0,
+          "early-best": 0,
+          "flat-distance": 0,
+          "forget-discovered": 0,
+          "last-candidate": 0,
+          "left-mid": 0,
+          "off-window": 0,
+          "omit-outgoing": 1,
+          "overwrite": 0,
+          "right-mid": 0,
+          "stack": 0,
+          "unrelated": 1,
+          "unsorted": 0,
+          "wrong-half": 0,
+          "zero-best": 0
+        },
+        "unsorted": {
+          "ambiguous": 1,
+          "correct": 0,
+          "early-best": 0,
+          "flat-distance": 0,
+          "forget-discovered": 0,
+          "last-candidate": 0,
+          "left-mid": 0,
+          "off-window": 0,
+          "omit-outgoing": 0,
+          "overwrite": 0,
+          "right-mid": 0,
+          "stack": 0,
+          "unrelated": 0,
+          "unsorted": 1,
+          "wrong-half": 0,
+          "zero-best": 0
+        },
+        "wrong-half": {
+          "ambiguous": 0,
+          "correct": 0,
+          "early-best": 0,
+          "flat-distance": 0,
+          "forget-discovered": 0,
+          "last-candidate": 0,
+          "left-mid": 0,
+          "off-window": 0,
+          "omit-outgoing": 0,
+          "overwrite": 0,
+          "right-mid": 0,
+          "stack": 0,
+          "unrelated": 0,
+          "unsorted": 0,
+          "wrong-half": 2,
+          "zero-best": 0
+        },
+        "zero-best": {
+          "ambiguous": 0,
+          "correct": 0,
+          "early-best": 0,
+          "flat-distance": 0,
+          "forget-discovered": 0,
+          "last-candidate": 0,
+          "left-mid": 0,
+          "off-window": 0,
+          "omit-outgoing": 0,
+          "overwrite": 0,
+          "right-mid": 0,
+          "stack": 0,
+          "unrelated": 0,
+          "unsorted": 1,
+          "wrong-half": 1,
+          "zero-best": 0
+        }
+      }
+    },
+    "abstentions": 24,
+    "ambiguousAndUnrelatedAbstentions": 4,
+    "inferenceMs": {
+      "n": 330,
+      "median": 0.0065105000000045266,
+      "p95": 0.010107000000004973
+    }
+  },
+  "pairedEvaluation": {
+    "keyword": {
+      "n": 176,
+      "correct": 40,
+      "accuracy": 0.22727272727272727,
+      "macroF1": 0.2727272727272727,
+      "perClass": [
+        {
+          "label": "left-mid",
+          "support": 16,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        },
+        {
+          "label": "right-mid",
+          "support": 16,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        },
+        {
+          "label": "wrong-half",
+          "support": 16,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        },
+        {
+          "label": "stack",
+          "support": 16,
+          "precision": 1,
+          "recall": 0.5,
+          "f1": 0.6666666666666666
+        },
+        {
+          "label": "flat-distance",
+          "support": 16,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        },
+        {
+          "label": "forget-discovered",
+          "support": 16,
+          "precision": 1,
+          "recall": 0.5,
+          "f1": 0.6666666666666666
+        },
+        {
+          "label": "overwrite",
+          "support": 16,
+          "precision": 1,
+          "recall": 0.5,
+          "f1": 0.6666666666666666
+        },
+        {
+          "label": "omit-outgoing",
+          "support": 16,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        },
+        {
+          "label": "off-window",
+          "support": 16,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        },
+        {
+          "label": "zero-best",
+          "support": 16,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        {
+          "label": "early-best",
+          "support": 16,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        }
+      ],
+      "matrix": {
+        "abstain": {
+          "abstain": 0,
+          "early-best": 0,
+          "flat-distance": 0,
+          "forget-discovered": 0,
+          "left-mid": 0,
+          "off-window": 0,
+          "omit-outgoing": 0,
+          "overwrite": 0,
+          "right-mid": 0,
+          "stack": 0,
+          "wrong-half": 0,
+          "zero-best": 0
+        },
+        "early-best": {
+          "abstain": 16,
+          "early-best": 0,
+          "flat-distance": 0,
+          "forget-discovered": 0,
+          "left-mid": 0,
+          "off-window": 0,
+          "omit-outgoing": 0,
+          "overwrite": 0,
+          "right-mid": 0,
+          "stack": 0,
+          "wrong-half": 0,
+          "zero-best": 0
+        },
+        "flat-distance": {
+          "abstain": 16,
+          "early-best": 0,
+          "flat-distance": 0,
+          "forget-discovered": 0,
+          "left-mid": 0,
+          "off-window": 0,
+          "omit-outgoing": 0,
+          "overwrite": 0,
+          "right-mid": 0,
+          "stack": 0,
+          "wrong-half": 0,
+          "zero-best": 0
+        },
+        "forget-discovered": {
+          "abstain": 8,
+          "early-best": 0,
+          "flat-distance": 0,
+          "forget-discovered": 8,
+          "left-mid": 0,
+          "off-window": 0,
+          "omit-outgoing": 0,
+          "overwrite": 0,
+          "right-mid": 0,
+          "stack": 0,
+          "wrong-half": 0,
+          "zero-best": 0
+        },
+        "left-mid": {
+          "abstain": 16,
+          "early-best": 0,
+          "flat-distance": 0,
+          "forget-discovered": 0,
+          "left-mid": 0,
+          "off-window": 0,
+          "omit-outgoing": 0,
+          "overwrite": 0,
+          "right-mid": 0,
+          "stack": 0,
+          "wrong-half": 0,
+          "zero-best": 0
+        },
+        "off-window": {
+          "abstain": 16,
+          "early-best": 0,
+          "flat-distance": 0,
+          "forget-discovered": 0,
+          "left-mid": 0,
+          "off-window": 0,
+          "omit-outgoing": 0,
+          "overwrite": 0,
+          "right-mid": 0,
+          "stack": 0,
+          "wrong-half": 0,
+          "zero-best": 0
+        },
+        "omit-outgoing": {
+          "abstain": 16,
+          "early-best": 0,
+          "flat-distance": 0,
+          "forget-discovered": 0,
+          "left-mid": 0,
+          "off-window": 0,
+          "omit-outgoing": 0,
+          "overwrite": 0,
+          "right-mid": 0,
+          "stack": 0,
+          "wrong-half": 0,
+          "zero-best": 0
+        },
+        "overwrite": {
+          "abstain": 8,
+          "early-best": 0,
+          "flat-distance": 0,
+          "forget-discovered": 0,
+          "left-mid": 0,
+          "off-window": 0,
+          "omit-outgoing": 0,
+          "overwrite": 8,
+          "right-mid": 0,
+          "stack": 0,
+          "wrong-half": 0,
+          "zero-best": 0
+        },
+        "right-mid": {
+          "abstain": 16,
+          "early-best": 0,
+          "flat-distance": 0,
+          "forget-discovered": 0,
+          "left-mid": 0,
+          "off-window": 0,
+          "omit-outgoing": 0,
+          "overwrite": 0,
+          "right-mid": 0,
+          "stack": 0,
+          "wrong-half": 0,
+          "zero-best": 0
+        },
+        "stack": {
+          "abstain": 8,
+          "early-best": 0,
+          "flat-distance": 0,
+          "forget-discovered": 0,
+          "left-mid": 0,
+          "off-window": 0,
+          "omit-outgoing": 0,
+          "overwrite": 0,
+          "right-mid": 0,
+          "stack": 8,
+          "wrong-half": 0,
+          "zero-best": 0
+        },
+        "wrong-half": {
+          "abstain": 16,
+          "early-best": 0,
+          "flat-distance": 0,
+          "forget-discovered": 0,
+          "left-mid": 0,
+          "off-window": 0,
+          "omit-outgoing": 0,
+          "overwrite": 0,
+          "right-mid": 0,
+          "stack": 0,
+          "wrong-half": 0,
+          "zero-best": 0
+        },
+        "zero-best": {
+          "abstain": 0,
+          "early-best": 0,
+          "flat-distance": 0,
+          "forget-discovered": 0,
+          "left-mid": 0,
+          "off-window": 0,
+          "omit-outgoing": 0,
+          "overwrite": 0,
+          "right-mid": 0,
+          "stack": 0,
+          "wrong-half": 0,
+          "zero-best": 16
+        }
+      }
+    },
+    "learned": {
+      "n": 176,
+      "correct": 96,
+      "accuracy": 0.5454545454545454,
+      "macroF1": 0.5277056277056277,
+      "perClass": [
+        {
+          "label": "left-mid",
+          "support": 16,
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1": 0.5
+        },
+        {
+          "label": "right-mid",
+          "support": 16,
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1": 0.5
+        },
+        {
+          "label": "wrong-half",
+          "support": 16,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        {
+          "label": "stack",
+          "support": 16,
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1": 0.5
+        },
+        {
+          "label": "flat-distance",
+          "support": 16,
+          "precision": 1,
+          "recall": 0.5,
+          "f1": 0.6666666666666666
+        },
+        {
+          "label": "forget-discovered",
+          "support": 16,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        },
+        {
+          "label": "overwrite",
+          "support": 16,
+          "precision": 0.3333333333333333,
+          "recall": 0.5,
+          "f1": 0.4
+        },
+        {
+          "label": "omit-outgoing",
+          "support": 16,
+          "precision": 0.4,
+          "recall": 1,
+          "f1": 0.5714285714285715
+        },
+        {
+          "label": "off-window",
+          "support": 16,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        },
+        {
+          "label": "zero-best",
+          "support": 16,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        {
+          "label": "early-best",
+          "support": 16,
+          "precision": 1,
+          "recall": 0.5,
+          "f1": 0.6666666666666666
+        }
+      ],
+      "matrix": {
+        "ambiguous": {
+          "ambiguous": 0,
+          "early-best": 0,
+          "flat-distance": 0,
+          "forget-discovered": 0,
+          "left-mid": 0,
+          "off-window": 0,
+          "omit-outgoing": 0,
+          "overwrite": 0,
+          "right-mid": 0,
+          "stack": 0,
+          "wrong-half": 0,
+          "zero-best": 0
+        },
+        "early-best": {
+          "ambiguous": 0,
+          "early-best": 8,
+          "flat-distance": 0,
+          "forget-discovered": 0,
+          "left-mid": 0,
+          "off-window": 0,
+          "omit-outgoing": 8,
+          "overwrite": 0,
+          "right-mid": 0,
+          "stack": 0,
+          "wrong-half": 0,
+          "zero-best": 0
+        },
+        "flat-distance": {
+          "ambiguous": 0,
+          "early-best": 0,
+          "flat-distance": 8,
+          "forget-discovered": 0,
+          "left-mid": 0,
+          "off-window": 0,
+          "omit-outgoing": 0,
+          "overwrite": 8,
+          "right-mid": 0,
+          "stack": 0,
+          "wrong-half": 0,
+          "zero-best": 0
+        },
+        "forget-discovered": {
+          "ambiguous": 8,
+          "early-best": 0,
+          "flat-distance": 0,
+          "forget-discovered": 0,
+          "left-mid": 0,
+          "off-window": 0,
+          "omit-outgoing": 0,
+          "overwrite": 0,
+          "right-mid": 0,
+          "stack": 8,
+          "wrong-half": 0,
+          "zero-best": 0
+        },
+        "left-mid": {
+          "ambiguous": 0,
+          "early-best": 0,
+          "flat-distance": 0,
+          "forget-discovered": 0,
+          "left-mid": 8,
+          "off-window": 0,
+          "omit-outgoing": 0,
+          "overwrite": 0,
+          "right-mid": 8,
+          "stack": 0,
+          "wrong-half": 0,
+          "zero-best": 0
+        },
+        "off-window": {
+          "ambiguous": 0,
+          "early-best": 0,
+          "flat-distance": 0,
+          "forget-discovered": 0,
+          "left-mid": 0,
+          "off-window": 0,
+          "omit-outgoing": 16,
+          "overwrite": 0,
+          "right-mid": 0,
+          "stack": 0,
+          "wrong-half": 0,
+          "zero-best": 0
+        },
+        "omit-outgoing": {
+          "ambiguous": 0,
+          "early-best": 0,
+          "flat-distance": 0,
+          "forget-discovered": 0,
+          "left-mid": 0,
+          "off-window": 0,
+          "omit-outgoing": 16,
+          "overwrite": 0,
+          "right-mid": 0,
+          "stack": 0,
+          "wrong-half": 0,
+          "zero-best": 0
+        },
+        "overwrite": {
+          "ambiguous": 0,
+          "early-best": 0,
+          "flat-distance": 0,
+          "forget-discovered": 8,
+          "left-mid": 0,
+          "off-window": 0,
+          "omit-outgoing": 0,
+          "overwrite": 8,
+          "right-mid": 0,
+          "stack": 0,
+          "wrong-half": 0,
+          "zero-best": 0
+        },
+        "right-mid": {
+          "ambiguous": 0,
+          "early-best": 0,
+          "flat-distance": 0,
+          "forget-discovered": 0,
+          "left-mid": 8,
+          "off-window": 0,
+          "omit-outgoing": 0,
+          "overwrite": 0,
+          "right-mid": 8,
+          "stack": 0,
+          "wrong-half": 0,
+          "zero-best": 0
+        },
+        "stack": {
+          "ambiguous": 0,
+          "early-best": 0,
+          "flat-distance": 0,
+          "forget-discovered": 0,
+          "left-mid": 0,
+          "off-window": 0,
+          "omit-outgoing": 0,
+          "overwrite": 8,
+          "right-mid": 0,
+          "stack": 8,
+          "wrong-half": 0,
+          "zero-best": 0
+        },
+        "wrong-half": {
+          "ambiguous": 0,
+          "early-best": 0,
+          "flat-distance": 0,
+          "forget-discovered": 0,
+          "left-mid": 0,
+          "off-window": 0,
+          "omit-outgoing": 0,
+          "overwrite": 0,
+          "right-mid": 0,
+          "stack": 0,
+          "wrong-half": 16,
+          "zero-best": 0
+        },
+        "zero-best": {
+          "ambiguous": 0,
+          "early-best": 0,
+          "flat-distance": 0,
+          "forget-discovered": 0,
+          "left-mid": 0,
+          "off-window": 0,
+          "omit-outgoing": 0,
+          "overwrite": 0,
+          "right-mid": 0,
+          "stack": 0,
+          "wrong-half": 0,
+          "zero-best": 16
+        }
+      }
+    },
+    "trace": {
+      "n": 176,
+      "correct": 128,
+      "accuracy": 0.7272727272727273,
+      "macroF1": 0.7784437784437782,
+      "perClass": [
+        {
+          "label": "left-mid",
+          "support": 16,
+          "precision": 1,
+          "recall": 0.625,
+          "f1": 0.7692307692307693
+        },
+        {
+          "label": "right-mid",
+          "support": 16,
+          "precision": 1,
+          "recall": 0.75,
+          "f1": 0.8571428571428571
+        },
+        {
+          "label": "wrong-half",
+          "support": 16,
+          "precision": 1,
+          "recall": 0.75,
+          "f1": 0.8571428571428571
+        },
+        {
+          "label": "stack",
+          "support": 16,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        {
+          "label": "flat-distance",
+          "support": 16,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        {
+          "label": "forget-discovered",
+          "support": 16,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        {
+          "label": "overwrite",
+          "support": 16,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        },
+        {
+          "label": "omit-outgoing",
+          "support": 16,
+          "precision": 1,
+          "recall": 0.75,
+          "f1": 0.8571428571428571
+        },
+        {
+          "label": "off-window",
+          "support": 16,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        {
+          "label": "zero-best",
+          "support": 16,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        {
+          "label": "early-best",
+          "support": 16,
+          "precision": 1,
+          "recall": 0.125,
+          "f1": 0.2222222222222222
+        }
+      ],
+      "matrix": {
+        "abstain": {
+          "abstain": 0,
+          "early-best": 0,
+          "flat-distance": 0,
+          "forget-discovered": 0,
+          "left-mid": 0,
+          "off-window": 0,
+          "omit-outgoing": 0,
+          "overwrite": 0,
+          "right-mid": 0,
+          "stack": 0,
+          "wrong-half": 0,
+          "zero-best": 0
+        },
+        "early-best": {
+          "abstain": 14,
+          "early-best": 2,
+          "flat-distance": 0,
+          "forget-discovered": 0,
+          "left-mid": 0,
+          "off-window": 0,
+          "omit-outgoing": 0,
+          "overwrite": 0,
+          "right-mid": 0,
+          "stack": 0,
+          "wrong-half": 0,
+          "zero-best": 0
+        },
+        "flat-distance": {
+          "abstain": 0,
+          "early-best": 0,
+          "flat-distance": 16,
+          "forget-discovered": 0,
+          "left-mid": 0,
+          "off-window": 0,
+          "omit-outgoing": 0,
+          "overwrite": 0,
+          "right-mid": 0,
+          "stack": 0,
+          "wrong-half": 0,
+          "zero-best": 0
+        },
+        "forget-discovered": {
+          "abstain": 0,
+          "early-best": 0,
+          "flat-distance": 0,
+          "forget-discovered": 16,
+          "left-mid": 0,
+          "off-window": 0,
+          "omit-outgoing": 0,
+          "overwrite": 0,
+          "right-mid": 0,
+          "stack": 0,
+          "wrong-half": 0,
+          "zero-best": 0
+        },
+        "left-mid": {
+          "abstain": 6,
+          "early-best": 0,
+          "flat-distance": 0,
+          "forget-discovered": 0,
+          "left-mid": 10,
+          "off-window": 0,
+          "omit-outgoing": 0,
+          "overwrite": 0,
+          "right-mid": 0,
+          "stack": 0,
+          "wrong-half": 0,
+          "zero-best": 0
+        },
+        "off-window": {
+          "abstain": 0,
+          "early-best": 0,
+          "flat-distance": 0,
+          "forget-discovered": 0,
+          "left-mid": 0,
+          "off-window": 16,
+          "omit-outgoing": 0,
+          "overwrite": 0,
+          "right-mid": 0,
+          "stack": 0,
+          "wrong-half": 0,
+          "zero-best": 0
+        },
+        "omit-outgoing": {
+          "abstain": 4,
+          "early-best": 0,
+          "flat-distance": 0,
+          "forget-discovered": 0,
+          "left-mid": 0,
+          "off-window": 0,
+          "omit-outgoing": 12,
+          "overwrite": 0,
+          "right-mid": 0,
+          "stack": 0,
+          "wrong-half": 0,
+          "zero-best": 0
+        },
+        "overwrite": {
+          "abstain": 16,
+          "early-best": 0,
+          "flat-distance": 0,
+          "forget-discovered": 0,
+          "left-mid": 0,
+          "off-window": 0,
+          "omit-outgoing": 0,
+          "overwrite": 0,
+          "right-mid": 0,
+          "stack": 0,
+          "wrong-half": 0,
+          "zero-best": 0
+        },
+        "right-mid": {
+          "abstain": 4,
+          "early-best": 0,
+          "flat-distance": 0,
+          "forget-discovered": 0,
+          "left-mid": 0,
+          "off-window": 0,
+          "omit-outgoing": 0,
+          "overwrite": 0,
+          "right-mid": 12,
+          "stack": 0,
+          "wrong-half": 0,
+          "zero-best": 0
+        },
+        "stack": {
+          "abstain": 0,
+          "early-best": 0,
+          "flat-distance": 0,
+          "forget-discovered": 0,
+          "left-mid": 0,
+          "off-window": 0,
+          "omit-outgoing": 0,
+          "overwrite": 0,
+          "right-mid": 0,
+          "stack": 16,
+          "wrong-half": 0,
+          "zero-best": 0
+        },
+        "wrong-half": {
+          "abstain": 4,
+          "early-best": 0,
+          "flat-distance": 0,
+          "forget-discovered": 0,
+          "left-mid": 0,
+          "off-window": 0,
+          "omit-outgoing": 0,
+          "overwrite": 0,
+          "right-mid": 0,
+          "stack": 0,
+          "wrong-half": 12,
+          "zero-best": 0
+        },
+        "zero-best": {
+          "abstain": 0,
+          "early-best": 0,
+          "flat-distance": 0,
+          "forget-discovered": 0,
+          "left-mid": 0,
+          "off-window": 0,
+          "omit-outgoing": 0,
+          "overwrite": 0,
+          "right-mid": 0,
+          "stack": 0,
+          "wrong-half": 0,
+          "zero-best": 16
+        }
+      }
+    },
+    "hybrid": {
+      "n": 176,
+      "correct": 139,
+      "accuracy": 0.7897727272727273,
+      "macroF1": 0.8506244713141264,
+      "perClass": [
+        {
+          "label": "left-mid",
+          "support": 16,
+          "precision": 1,
+          "recall": 0.8125,
+          "f1": 0.896551724137931
+        },
+        {
+          "label": "right-mid",
+          "support": 16,
+          "precision": 1,
+          "recall": 0.75,
+          "f1": 0.8571428571428571
+        },
+        {
+          "label": "wrong-half",
+          "support": 16,
+          "precision": 1,
+          "recall": 0.75,
+          "f1": 0.8571428571428571
+        },
+        {
+          "label": "stack",
+          "support": 16,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        {
+          "label": "flat-distance",
+          "support": 16,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        {
+          "label": "forget-discovered",
+          "support": 16,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        {
+          "label": "overwrite",
+          "support": 16,
+          "precision": 1,
+          "recall": 0.5,
+          "f1": 0.6666666666666666
+        },
+        {
+          "label": "omit-outgoing",
+          "support": 16,
+          "precision": 1,
+          "recall": 0.75,
+          "f1": 0.8571428571428571
+        },
+        {
+          "label": "off-window",
+          "support": 16,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        {
+          "label": "zero-best",
+          "support": 16,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        {
+          "label": "early-best",
+          "support": 16,
+          "precision": 1,
+          "recall": 0.125,
+          "f1": 0.2222222222222222
+        }
+      ],
+      "matrix": {
+        "abstain": {
+          "abstain": 0,
+          "early-best": 0,
+          "flat-distance": 0,
+          "forget-discovered": 0,
+          "left-mid": 0,
+          "off-window": 0,
+          "omit-outgoing": 0,
+          "overwrite": 0,
+          "right-mid": 0,
+          "stack": 0,
+          "wrong-half": 0,
+          "zero-best": 0
+        },
+        "early-best": {
+          "abstain": 14,
+          "early-best": 2,
+          "flat-distance": 0,
+          "forget-discovered": 0,
+          "left-mid": 0,
+          "off-window": 0,
+          "omit-outgoing": 0,
+          "overwrite": 0,
+          "right-mid": 0,
+          "stack": 0,
+          "wrong-half": 0,
+          "zero-best": 0
+        },
+        "flat-distance": {
+          "abstain": 0,
+          "early-best": 0,
+          "flat-distance": 16,
+          "forget-discovered": 0,
+          "left-mid": 0,
+          "off-window": 0,
+          "omit-outgoing": 0,
+          "overwrite": 0,
+          "right-mid": 0,
+          "stack": 0,
+          "wrong-half": 0,
+          "zero-best": 0
+        },
+        "forget-discovered": {
+          "abstain": 0,
+          "early-best": 0,
+          "flat-distance": 0,
+          "forget-discovered": 16,
+          "left-mid": 0,
+          "off-window": 0,
+          "omit-outgoing": 0,
+          "overwrite": 0,
+          "right-mid": 0,
+          "stack": 0,
+          "wrong-half": 0,
+          "zero-best": 0
+        },
+        "left-mid": {
+          "abstain": 3,
+          "early-best": 0,
+          "flat-distance": 0,
+          "forget-discovered": 0,
+          "left-mid": 13,
+          "off-window": 0,
+          "omit-outgoing": 0,
+          "overwrite": 0,
+          "right-mid": 0,
+          "stack": 0,
+          "wrong-half": 0,
+          "zero-best": 0
+        },
+        "off-window": {
+          "abstain": 0,
+          "early-best": 0,
+          "flat-distance": 0,
+          "forget-discovered": 0,
+          "left-mid": 0,
+          "off-window": 16,
+          "omit-outgoing": 0,
+          "overwrite": 0,
+          "right-mid": 0,
+          "stack": 0,
+          "wrong-half": 0,
+          "zero-best": 0
+        },
+        "omit-outgoing": {
+          "abstain": 4,
+          "early-best": 0,
+          "flat-distance": 0,
+          "forget-discovered": 0,
+          "left-mid": 0,
+          "off-window": 0,
+          "omit-outgoing": 12,
+          "overwrite": 0,
+          "right-mid": 0,
+          "stack": 0,
+          "wrong-half": 0,
+          "zero-best": 0
+        },
+        "overwrite": {
+          "abstain": 8,
+          "early-best": 0,
+          "flat-distance": 0,
+          "forget-discovered": 0,
+          "left-mid": 0,
+          "off-window": 0,
+          "omit-outgoing": 0,
+          "overwrite": 8,
+          "right-mid": 0,
+          "stack": 0,
+          "wrong-half": 0,
+          "zero-best": 0
+        },
+        "right-mid": {
+          "abstain": 4,
+          "early-best": 0,
+          "flat-distance": 0,
+          "forget-discovered": 0,
+          "left-mid": 0,
+          "off-window": 0,
+          "omit-outgoing": 0,
+          "overwrite": 0,
+          "right-mid": 12,
+          "stack": 0,
+          "wrong-half": 0,
+          "zero-best": 0
+        },
+        "stack": {
+          "abstain": 0,
+          "early-best": 0,
+          "flat-distance": 0,
+          "forget-discovered": 0,
+          "left-mid": 0,
+          "off-window": 0,
+          "omit-outgoing": 0,
+          "overwrite": 0,
+          "right-mid": 0,
+          "stack": 16,
+          "wrong-half": 0,
+          "zero-best": 0
+        },
+        "wrong-half": {
+          "abstain": 4,
+          "early-best": 0,
+          "flat-distance": 0,
+          "forget-discovered": 0,
+          "left-mid": 0,
+          "off-window": 0,
+          "omit-outgoing": 0,
+          "overwrite": 0,
+          "right-mid": 0,
+          "stack": 0,
+          "wrong-half": 12,
+          "zero-best": 0
+        },
+        "zero-best": {
+          "abstain": 0,
+          "early-best": 0,
+          "flat-distance": 0,
+          "forget-discovered": 0,
+          "left-mid": 0,
+          "off-window": 0,
+          "omit-outgoing": 0,
+          "overwrite": 0,
+          "right-mid": 0,
+          "stack": 0,
+          "wrong-half": 0,
+          "zero-best": 16
+        }
+      }
+    }
+  },
+  "searches": [
+    {
+      "model": "left-mid",
+      "strategy": "exhaustive",
+      "trials": 10,
+      "verified": 10,
+      "budgetExhaustions": 0,
+      "statuses": [
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found"
+      ],
+      "explored": {
+        "n": 10,
+        "median": 2,
+        "p95": 2
+      },
+      "durationMs": {
+        "n": 10,
+        "median": 0.040469500000007486,
+        "p95": 0.5183080000000047
+      },
+      "firstWitnessMs": {
+        "n": 10,
+        "median": 0.02026649999999819,
+        "p95": 0.2925809999999984
+      },
+      "initialComplexity": {
+        "n": 10,
+        "median": 101,
+        "p95": 101
+      },
+      "finalComplexity": {
+        "n": 10,
+        "median": 101,
+        "p95": 101
+      },
+      "example": {
+        "kind": "binary",
+        "values": [
+          -1
+        ],
+        "target": 0
+      },
+      "difference": {
+        "phase": "narrow",
+        "occurrence": 1,
+        "field": "left",
+        "reference": 1,
+        "variant": 0
+      }
+    },
+    {
+      "model": "left-mid",
+      "strategy": "random",
+      "trials": 10,
+      "verified": 10,
+      "budgetExhaustions": 0,
+      "statuses": [
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found"
+      ],
+      "explored": {
+        "n": 10,
+        "median": 11.5,
+        "p95": 20
+      },
+      "durationMs": {
+        "n": 10,
+        "median": 0.1559365000000028,
+        "p95": 0.27204100000000153
+      },
+      "firstWitnessMs": {
+        "n": 10,
+        "median": 0.02544250000000403,
+        "p95": 0.051081999999993855
+      },
+      "initialComplexity": {
+        "n": 10,
+        "median": 516,
+        "p95": 529
+      },
+      "finalComplexity": {
+        "n": 10,
+        "median": 101,
+        "p95": 101
+      },
+      "example": {
+        "kind": "binary",
+        "values": [
+          0
+        ],
+        "target": 1
+      },
+      "difference": {
+        "phase": "narrow",
+        "occurrence": 1,
+        "field": "left",
+        "reference": 1,
+        "variant": 0
+      }
+    },
+    {
+      "model": "right-mid",
+      "strategy": "exhaustive",
+      "trials": 10,
+      "verified": 10,
+      "budgetExhaustions": 0,
+      "statuses": [
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found"
+      ],
+      "explored": {
+        "n": 10,
+        "median": 8,
+        "p95": 8
+      },
+      "durationMs": {
+        "n": 10,
+        "median": 0.07566849999999903,
+        "p95": 0.09353699999999776
+      },
+      "firstWitnessMs": {
+        "n": 10,
+        "median": 0.0448289999999929,
+        "p95": 0.053867999999994254
+      },
+      "initialComplexity": {
+        "n": 10,
+        "median": 103,
+        "p95": 103
+      },
+      "finalComplexity": {
+        "n": 10,
+        "median": 101,
+        "p95": 101
+      },
+      "example": {
+        "kind": "binary",
+        "values": [
+          0
+        ],
+        "target": -1
+      },
+      "difference": {
+        "phase": "narrow",
+        "occurrence": 1,
+        "field": "right",
+        "reference": -1,
+        "variant": 0
+      }
+    },
+    {
+      "model": "right-mid",
+      "strategy": "random",
+      "trials": 10,
+      "verified": 10,
+      "budgetExhaustions": 0,
+      "statuses": [
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found"
+      ],
+      "explored": {
+        "n": 10,
+        "median": 12,
+        "p95": 27
+      },
+      "durationMs": {
+        "n": 10,
+        "median": 0.12864849999999706,
+        "p95": 0.32886799999999994
+      },
+      "firstWitnessMs": {
+        "n": 10,
+        "median": 0.020650500000002125,
+        "p95": 0.06922899999999288
+      },
+      "initialComplexity": {
+        "n": 10,
+        "median": 513,
+        "p95": 529
+      },
+      "finalComplexity": {
+        "n": 10,
+        "median": 101,
+        "p95": 308
+      },
+      "example": {
+        "kind": "binary",
+        "values": [
+          1
+        ],
+        "target": 0
+      },
+      "difference": {
+        "phase": "narrow",
+        "occurrence": 1,
+        "field": "right",
+        "reference": -1,
+        "variant": 0
+      }
+    },
+    {
+      "model": "wrong-half",
+      "strategy": "exhaustive",
+      "trials": 10,
+      "verified": 10,
+      "budgetExhaustions": 0,
+      "statuses": [
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found"
+      ],
+      "explored": {
+        "n": 10,
+        "median": 2,
+        "p95": 2
+      },
+      "durationMs": {
+        "n": 10,
+        "median": 0.014956500000003814,
+        "p95": 0.017135000000010336
+      },
+      "firstWitnessMs": {
+        "n": 10,
+        "median": 0.007742499999999097,
+        "p95": 0.00936500000000251
+      },
+      "initialComplexity": {
+        "n": 10,
+        "median": 101,
+        "p95": 101
+      },
+      "finalComplexity": {
+        "n": 10,
+        "median": 101,
+        "p95": 101
+      },
+      "example": {
+        "kind": "binary",
+        "values": [
+          -1
+        ],
+        "target": 0
+      },
+      "difference": {
+        "phase": "narrow",
+        "occurrence": 1,
+        "field": "left",
+        "reference": 1,
+        "variant": 0
+      }
+    },
+    {
+      "model": "wrong-half",
+      "strategy": "random",
+      "trials": 10,
+      "verified": 10,
+      "budgetExhaustions": 0,
+      "statuses": [
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found"
+      ],
+      "explored": {
+        "n": 10,
+        "median": 10.5,
+        "p95": 12
+      },
+      "durationMs": {
+        "n": 10,
+        "median": 0.10485500000000059,
+        "p95": 0.1984729999999928
+      },
+      "firstWitnessMs": {
+        "n": 10,
+        "median": 0.014508499999998037,
+        "p95": 0.14468200000000309
+      },
+      "initialComplexity": {
+        "n": 10,
+        "median": 519.5,
+        "p95": 529
+      },
+      "finalComplexity": {
+        "n": 10,
+        "median": 101,
+        "p95": 101
+      },
+      "example": {
+        "kind": "binary",
+        "values": [
+          0
+        ],
+        "target": 1
+      },
+      "difference": {
+        "phase": "narrow",
+        "occurrence": 1,
+        "field": "left",
+        "reference": 1,
+        "variant": 0
+      }
+    },
+    {
+      "model": "last-candidate",
+      "strategy": "exhaustive",
+      "trials": 10,
+      "verified": 10,
+      "budgetExhaustions": 0,
+      "statuses": [
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found"
+      ],
+      "explored": {
+        "n": 10,
+        "median": 2,
+        "p95": 2
+      },
+      "durationMs": {
+        "n": 10,
+        "median": 0.013811500000002752,
+        "p95": 0.0576640000000026
+      },
+      "firstWitnessMs": {
+        "n": 10,
+        "median": 0.0062475000000006276,
+        "p95": 0.04620900000000461
+      },
+      "initialComplexity": {
+        "n": 10,
+        "median": 101,
+        "p95": 101
+      },
+      "finalComplexity": {
+        "n": 10,
+        "median": 100,
+        "p95": 100
+      },
+      "example": {
+        "kind": "binary",
+        "values": [
+          0
+        ],
+        "target": 0
+      },
+      "difference": {
+        "phase": "probe",
+        "occurrence": 1,
+        "field": "checkpoint",
+        "reference": "reached",
+        "variant": "missing"
+      }
+    },
+    {
+      "model": "last-candidate",
+      "strategy": "random",
+      "trials": 10,
+      "verified": 10,
+      "budgetExhaustions": 0,
+      "statuses": [
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found"
+      ],
+      "explored": {
+        "n": 10,
+        "median": 12.5,
+        "p95": 17
+      },
+      "durationMs": {
+        "n": 10,
+        "median": 0.12283299999999997,
+        "p95": 0.19749299999999437
+      },
+      "firstWitnessMs": {
+        "n": 10,
+        "median": 0.016743499999996914,
+        "p95": 0.025932999999994877
+      },
+      "initialComplexity": {
+        "n": 10,
+        "median": 516,
+        "p95": 529
+      },
+      "finalComplexity": {
+        "n": 10,
+        "median": 100,
+        "p95": 301
+      },
+      "example": {
+        "kind": "binary",
+        "values": [
+          0
+        ],
+        "target": 0
+      },
+      "difference": {
+        "phase": "probe",
+        "occurrence": 1,
+        "field": "checkpoint",
+        "reference": "reached",
+        "variant": "missing"
+      }
+    },
+    {
+      "model": "unsorted",
+      "strategy": "exhaustive",
+      "trials": 10,
+      "verified": 10,
+      "budgetExhaustions": 0,
+      "statuses": [
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found"
+      ],
+      "explored": {
+        "n": 10,
+        "median": 4,
+        "p95": 4
+      },
+      "durationMs": {
+        "n": 10,
+        "median": 0.011358499999992944,
+        "p95": 0.0651110000000017
+      },
+      "firstWitnessMs": {
+        "n": 10,
+        "median": 0.007023999999994146,
+        "p95": 0.05685900000000288
+      },
+      "initialComplexity": {
+        "n": 10,
+        "median": 201,
+        "p95": 201
+      },
+      "finalComplexity": {
+        "n": 10,
+        "median": 201,
+        "p95": 201
+      },
+      "example": {
+        "kind": "binary",
+        "values": [
+          0,
+          -1
+        ],
+        "target": 0
+      },
+      "difference": {
+        "phase": "precondition",
+        "occurrence": 1,
+        "field": "status",
+        "reference": "INVALID_INPUT",
+        "variant": "COMPLETED"
+      }
+    },
+    {
+      "model": "unsorted",
+      "strategy": "random",
+      "trials": 10,
+      "verified": 10,
+      "budgetExhaustions": 0,
+      "statuses": [
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found"
+      ],
+      "explored": {
+        "n": 10,
+        "median": 22.5,
+        "p95": 32
+      },
+      "durationMs": {
+        "n": 10,
+        "median": 0.07297350000000336,
+        "p95": 0.11116599999999721
+      },
+      "firstWitnessMs": {
+        "n": 10,
+        "median": 0.0075649999999996,
+        "p95": 0.009230000000002292
+      },
+      "initialComplexity": {
+        "n": 10,
+        "median": 522.5,
+        "p95": 529
+      },
+      "finalComplexity": {
+        "n": 10,
+        "median": 201,
+        "p95": 201
+      },
+      "example": {
+        "kind": "binary",
+        "values": [
+          0,
+          -1
+        ],
+        "target": 0
+      },
+      "difference": {
+        "phase": "precondition",
+        "occurrence": 1,
+        "field": "status",
+        "reference": "INVALID_INPUT",
+        "variant": "COMPLETED"
+      }
+    },
+    {
+      "model": "stack",
+      "strategy": "exhaustive",
+      "trials": 10,
+      "verified": 10,
+      "budgetExhaustions": 0,
+      "statuses": [
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found"
+      ],
+      "explored": {
+        "n": 10,
+        "median": 27,
+        "p95": 27
+      },
+      "durationMs": {
+        "n": 10,
+        "median": 0.5022930000000088,
+        "p95": 0.8696079999999995
+      },
+      "firstWitnessMs": {
+        "n": 10,
+        "median": 0.4917310000000015,
+        "p95": 0.8559119999999893
+      },
+      "initialComplexity": {
+        "n": 10,
+        "median": 320,
+        "p95": 320
+      },
+      "finalComplexity": {
+        "n": 10,
+        "median": 320,
+        "p95": 320
+      },
+      "example": {
+        "kind": "bfs",
+        "nodes": 3,
+        "directed": false,
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "source": 0
+      },
+      "difference": {
+        "phase": "take",
+        "occurrence": 2,
+        "field": "current",
+        "reference": 1,
+        "variant": 2
+      }
+    },
+    {
+      "model": "stack",
+      "strategy": "random",
+      "trials": 10,
+      "verified": 10,
+      "budgetExhaustions": 0,
+      "statuses": [
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found"
+      ],
+      "explored": {
+        "n": 10,
+        "median": 17,
+        "p95": 29
+      },
+      "durationMs": {
+        "n": 10,
+        "median": 0.5522800000000103,
+        "p95": 0.8418309999999849
+      },
+      "firstWitnessMs": {
+        "n": 10,
+        "median": 0.06426999999999339,
+        "p95": 0.39878799999999615
+      },
+      "initialComplexity": {
+        "n": 10,
+        "median": 562.5,
+        "p95": 711
+      },
+      "finalComplexity": {
+        "n": 10,
+        "median": 430.5,
+        "p95": 432
+      },
+      "example": {
+        "kind": "bfs",
+        "nodes": 4,
+        "directed": false,
+        "edges": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "source": 2
+      },
+      "difference": {
+        "phase": "take",
+        "occurrence": 3,
+        "field": "current",
+        "reference": 0,
+        "variant": 1
+      }
+    },
+    {
+      "model": "flat-distance",
+      "strategy": "exhaustive",
+      "trials": 10,
+      "verified": 10,
+      "budgetExhaustions": 0,
+      "statuses": [
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found"
+      ],
+      "explored": {
+        "n": 10,
+        "median": 28,
+        "p95": 28
+      },
+      "durationMs": {
+        "n": 10,
+        "median": 0.44392799999999966,
+        "p95": 0.6610220000000027
+      },
+      "firstWitnessMs": {
+        "n": 10,
+        "median": 0.43782350000000747,
+        "p95": 0.6342900000000213
+      },
+      "initialComplexity": {
+        "n": 10,
+        "median": 321,
+        "p95": 321
+      },
+      "finalComplexity": {
+        "n": 10,
+        "median": 321,
+        "p95": 321
+      },
+      "example": {
+        "kind": "bfs",
+        "nodes": 3,
+        "directed": false,
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "source": 1
+      },
+      "difference": {
+        "phase": "expand",
+        "occurrence": 2,
+        "field": "distance",
+        "reference": [
+          1,
+          0,
+          2
+        ],
+        "variant": [
+          1,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "model": "flat-distance",
+      "strategy": "random",
+      "trials": 10,
+      "verified": 10,
+      "budgetExhaustions": 0,
+      "statuses": [
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found"
+      ],
+      "explored": {
+        "n": 10,
+        "median": 19.5,
+        "p95": 31
+      },
+      "durationMs": {
+        "n": 10,
+        "median": 0.3402320000000003,
+        "p95": 0.9301250000000039
+      },
+      "firstWitnessMs": {
+        "n": 10,
+        "median": 0.05325899999999706,
+        "p95": 0.0887830000000065
+      },
+      "initialComplexity": {
+        "n": 10,
+        "median": 548.5,
+        "p95": 711
+      },
+      "finalComplexity": {
+        "n": 10,
+        "median": 321,
+        "p95": 323
+      },
+      "example": {
+        "kind": "bfs",
+        "nodes": 3,
+        "directed": false,
+        "edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "source": 1
+      },
+      "difference": {
+        "phase": "expand",
+        "occurrence": 2,
+        "field": "distance",
+        "reference": [
+          2,
+          0,
+          1
+        ],
+        "variant": [
+          1,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "model": "forget-discovered",
+      "strategy": "exhaustive",
+      "trials": 10,
+      "verified": 10,
+      "budgetExhaustions": 0,
+      "statuses": [
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found"
+      ],
+      "explored": {
+        "n": 10,
+        "median": 5,
+        "p95": 5
+      },
+      "durationMs": {
+        "n": 10,
+        "median": 0.2943794999999909,
+        "p95": 0.679191000000003
+      },
+      "firstWitnessMs": {
+        "n": 10,
+        "median": 0.2913429999999977,
+        "p95": 0.6751120000000128
+      },
+      "initialComplexity": {
+        "n": 10,
+        "median": 210,
+        "p95": 210
+      },
+      "finalComplexity": {
+        "n": 10,
+        "median": 210,
+        "p95": 210
+      },
+      "example": {
+        "kind": "bfs",
+        "nodes": 2,
+        "directed": false,
+        "edges": [
+          [
+            0,
+            1
+          ]
+        ],
+        "source": 0
+      },
+      "difference": {
+        "phase": "expand",
+        "occurrence": 2,
+        "field": "queue",
+        "reference": [],
+        "variant": [
+          0
+        ]
+      }
+    },
+    {
+      "model": "forget-discovered",
+      "strategy": "random",
+      "trials": 10,
+      "verified": 10,
+      "budgetExhaustions": 0,
+      "statuses": [
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found"
+      ],
+      "explored": {
+        "n": 10,
+        "median": 16.5,
+        "p95": 35
+      },
+      "durationMs": {
+        "n": 10,
+        "median": 2.206851499999999,
+        "p95": 5.552941000000004
+      },
+      "firstWitnessMs": {
+        "n": 10,
+        "median": 0.35151250000001255,
+        "p95": 1.64855799999998
+      },
+      "initialComplexity": {
+        "n": 10,
+        "median": 548,
+        "p95": 711
+      },
+      "finalComplexity": {
+        "n": 10,
+        "median": 211,
+        "p95": 333
+      },
+      "example": {
+        "kind": "bfs",
+        "nodes": 2,
+        "directed": false,
+        "edges": [
+          [
+            0,
+            1
+          ]
+        ],
+        "source": 0
+      },
+      "difference": {
+        "phase": "expand",
+        "occurrence": 2,
+        "field": "queue",
+        "reference": [],
+        "variant": [
+          0
+        ]
+      }
+    },
+    {
+      "model": "overwrite",
+      "strategy": "exhaustive",
+      "trials": 10,
+      "verified": 10,
+      "budgetExhaustions": 0,
+      "statuses": [
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found"
+      ],
+      "explored": {
+        "n": 10,
+        "median": 5,
+        "p95": 5
+      },
+      "durationMs": {
+        "n": 10,
+        "median": 0.07536050000001637,
+        "p95": 0.18854099999998652
+      },
+      "firstWitnessMs": {
+        "n": 10,
+        "median": 0.07339749999999867,
+        "p95": 0.18228499999997894
+      },
+      "initialComplexity": {
+        "n": 10,
+        "median": 210,
+        "p95": 210
+      },
+      "finalComplexity": {
+        "n": 10,
+        "median": 210,
+        "p95": 210
+      },
+      "example": {
+        "kind": "bfs",
+        "nodes": 2,
+        "directed": false,
+        "edges": [
+          [
+            0,
+            1
+          ]
+        ],
+        "source": 0
+      },
+      "difference": {
+        "phase": "expand",
+        "occurrence": 2,
+        "field": "distance",
+        "reference": [
+          0,
+          1
+        ],
+        "variant": [
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "model": "overwrite",
+      "strategy": "random",
+      "trials": 10,
+      "verified": 10,
+      "budgetExhaustions": 0,
+      "statuses": [
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found"
+      ],
+      "explored": {
+        "n": 10,
+        "median": 16.5,
+        "p95": 35
+      },
+      "durationMs": {
+        "n": 10,
+        "median": 0.4240985000000137,
+        "p95": 1.1750279999999975
+      },
+      "firstWitnessMs": {
+        "n": 10,
+        "median": 0.06326399999998955,
+        "p95": 0.09374300000001767
+      },
+      "initialComplexity": {
+        "n": 10,
+        "median": 548,
+        "p95": 711
+      },
+      "finalComplexity": {
+        "n": 10,
+        "median": 211,
+        "p95": 333
+      },
+      "example": {
+        "kind": "bfs",
+        "nodes": 2,
+        "directed": false,
+        "edges": [
+          [
+            0,
+            1
+          ]
+        ],
+        "source": 0
+      },
+      "difference": {
+        "phase": "expand",
+        "occurrence": 2,
+        "field": "distance",
+        "reference": [
+          0,
+          1
+        ],
+        "variant": [
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "model": "omit-outgoing",
+      "strategy": "exhaustive",
+      "trials": 10,
+      "verified": 10,
+      "budgetExhaustions": 0,
+      "statuses": [
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found"
+      ],
+      "explored": {
+        "n": 10,
+        "median": 7,
+        "p95": 7
+      },
+      "durationMs": {
+        "n": 10,
+        "median": 0.068680999999998,
+        "p95": 0.20480900000001157
+      },
+      "firstWitnessMs": {
+        "n": 10,
+        "median": 0.030472999999986428,
+        "p95": 0.14242900000002123
+      },
+      "initialComplexity": {
+        "n": 10,
+        "median": 203,
+        "p95": 203
+      },
+      "finalComplexity": {
+        "n": 10,
+        "median": 202,
+        "p95": 202
+      },
+      "example": {
+        "kind": "window",
+        "values": [
+          -1,
+          0
+        ],
+        "k": 1
+      },
+      "difference": {
+        "phase": "roll",
+        "occurrence": 1,
+        "field": "sum",
+        "reference": 0,
+        "variant": -1
+      }
+    },
+    {
+      "model": "omit-outgoing",
+      "strategy": "random",
+      "trials": 10,
+      "verified": 10,
+      "budgetExhaustions": 0,
+      "statuses": [
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found"
+      ],
+      "explored": {
+        "n": 10,
+        "median": 37.5,
+        "p95": 52
+      },
+      "durationMs": {
+        "n": 10,
+        "median": 0.4027240000000063,
+        "p95": 0.7402989999999932
+      },
+      "firstWitnessMs": {
+        "n": 10,
+        "median": 0.018006499999998482,
+        "p95": 0.040825000000012324
+      },
+      "initialComplexity": {
+        "n": 10,
+        "median": 516,
+        "p95": 528
+      },
+      "finalComplexity": {
+        "n": 10,
+        "median": 202,
+        "p95": 202
+      },
+      "example": {
+        "kind": "window",
+        "values": [
+          -1,
+          0
+        ],
+        "k": 1
+      },
+      "difference": {
+        "phase": "roll",
+        "occurrence": 1,
+        "field": "sum",
+        "reference": 0,
+        "variant": -1
+      }
+    },
+    {
+      "model": "off-window",
+      "strategy": "exhaustive",
+      "trials": 10,
+      "verified": 10,
+      "budgetExhaustions": 0,
+      "statuses": [
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found"
+      ],
+      "explored": {
+        "n": 10,
+        "median": 7,
+        "p95": 7
+      },
+      "durationMs": {
+        "n": 10,
+        "median": 0.05802050000001202,
+        "p95": 0.07850700000000188
+      },
+      "firstWitnessMs": {
+        "n": 10,
+        "median": 0.04598649999999793,
+        "p95": 0.06164499999999862
+      },
+      "initialComplexity": {
+        "n": 10,
+        "median": 202,
+        "p95": 202
+      },
+      "finalComplexity": {
+        "n": 10,
+        "median": 202,
+        "p95": 202
+      },
+      "example": {
+        "kind": "window",
+        "values": [
+          -1,
+          0
+        ],
+        "k": 1
+      },
+      "difference": {
+        "phase": "roll",
+        "occurrence": 1,
+        "field": "outgoing",
+        "reference": -1,
+        "variant": 0
+      }
+    },
+    {
+      "model": "off-window",
+      "strategy": "random",
+      "trials": 10,
+      "verified": 10,
+      "budgetExhaustions": 0,
+      "statuses": [
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found"
+      ],
+      "explored": {
+        "n": 10,
+        "median": 30.5,
+        "p95": 51
+      },
+      "durationMs": {
+        "n": 10,
+        "median": 0.26325199999999427,
+        "p95": 0.4566680000000076
+      },
+      "firstWitnessMs": {
+        "n": 10,
+        "median": 0.017119500000006838,
+        "p95": 0.029684000000003152
+      },
+      "initialComplexity": {
+        "n": 10,
+        "median": 514.5,
+        "p95": 528
+      },
+      "finalComplexity": {
+        "n": 10,
+        "median": 202,
+        "p95": 202
+      },
+      "example": {
+        "kind": "window",
+        "values": [
+          -1,
+          0
+        ],
+        "k": 1
+      },
+      "difference": {
+        "phase": "roll",
+        "occurrence": 1,
+        "field": "outgoing",
+        "reference": -1,
+        "variant": 0
+      }
+    },
+    {
+      "model": "zero-best",
+      "strategy": "exhaustive",
+      "trials": 10,
+      "verified": 10,
+      "budgetExhaustions": 0,
+      "statuses": [
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found"
+      ],
+      "explored": {
+        "n": 10,
+        "median": 2,
+        "p95": 2
+      },
+      "durationMs": {
+        "n": 10,
+        "median": 0.012665999999995847,
+        "p95": 0.015705999999994447
+      },
+      "firstWitnessMs": {
+        "n": 10,
+        "median": 0.006242000000014514,
+        "p95": 0.008904999999998608
+      },
+      "initialComplexity": {
+        "n": 10,
+        "median": 102,
+        "p95": 102
+      },
+      "finalComplexity": {
+        "n": 10,
+        "median": 102,
+        "p95": 102
+      },
+      "example": {
+        "kind": "window",
+        "values": [
+          -1
+        ],
+        "k": 1
+      },
+      "difference": {
+        "phase": "first",
+        "occurrence": 1,
+        "field": "best",
+        "reference": -1,
+        "variant": 0
+      }
+    },
+    {
+      "model": "zero-best",
+      "strategy": "random",
+      "trials": 10,
+      "verified": 10,
+      "budgetExhaustions": 0,
+      "statuses": [
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found"
+      ],
+      "explored": {
+        "n": 10,
+        "median": 12,
+        "p95": 50
+      },
+      "durationMs": {
+        "n": 10,
+        "median": 0.12586900000000867,
+        "p95": 0.776188999999988
+      },
+      "firstWitnessMs": {
+        "n": 10,
+        "median": 0.025457999999986214,
+        "p95": 0.3689729999999827
+      },
+      "initialComplexity": {
+        "n": 10,
+        "median": 465,
+        "p95": 635
+      },
+      "finalComplexity": {
+        "n": 10,
+        "median": 203,
+        "p95": 506
+      },
+      "example": {
+        "kind": "window",
+        "values": [
+          0,
+          0,
+          -1
+        ],
+        "k": 3
+      },
+      "difference": {
+        "phase": "first",
+        "occurrence": 1,
+        "field": "best",
+        "reference": -1,
+        "variant": 0
+      }
+    },
+    {
+      "model": "early-best",
+      "strategy": "exhaustive",
+      "trials": 10,
+      "verified": 10,
+      "budgetExhaustions": 0,
+      "statuses": [
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found"
+      ],
+      "explored": {
+        "n": 10,
+        "median": 7,
+        "p95": 7
+      },
+      "durationMs": {
+        "n": 10,
+        "median": 0.054154500000009875,
+        "p95": 0.06414200000000392
+      },
+      "firstWitnessMs": {
+        "n": 10,
+        "median": 0.04202450000001079,
+        "p95": 0.05231399999999553
+      },
+      "initialComplexity": {
+        "n": 10,
+        "median": 202,
+        "p95": 202
+      },
+      "finalComplexity": {
+        "n": 10,
+        "median": 202,
+        "p95": 202
+      },
+      "example": {
+        "kind": "window",
+        "values": [
+          -1,
+          0
+        ],
+        "k": 1
+      },
+      "difference": {
+        "phase": "roll",
+        "occurrence": 1,
+        "field": "best",
+        "reference": 0,
+        "variant": -1
+      }
+    },
+    {
+      "model": "early-best",
+      "strategy": "random",
+      "trials": 10,
+      "verified": 10,
+      "budgetExhaustions": 0,
+      "statuses": [
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found",
+        "witness found"
+      ],
+      "explored": {
+        "n": 10,
+        "median": 28.5,
+        "p95": 53
+      },
+      "durationMs": {
+        "n": 10,
+        "median": 0.28998550000000023,
+        "p95": 0.4834539999999947
+      },
+      "firstWitnessMs": {
+        "n": 10,
+        "median": 0.01634400000000369,
+        "p95": 0.0696439999999825
+      },
+      "initialComplexity": {
+        "n": 10,
+        "median": 518.5,
+        "p95": 618
+      },
+      "finalComplexity": {
+        "n": 10,
+        "median": 202,
+        "p95": 202
+      },
+      "example": {
+        "kind": "window",
+        "values": [
+          -1,
+          0
+        ],
+        "k": 1
+      },
+      "difference": {
+        "phase": "roll",
+        "occurrence": 1,
+        "field": "best",
+        "reference": 0,
+        "variant": -1
+      }
+    }
+  ],
+  "simulations": [
+    {
+      "method": "fixed",
+      "episodes": 150,
+      "identified": 30,
+      "unresolved": 120,
+      "questions": {
+        "n": 150,
+        "median": 6,
+        "p95": 6
+      },
+      "solvedQuestions": {
+        "n": 30,
+        "median": 5,
+        "p95": 5
+      },
+      "selectionMs": {
+        "n": 840,
+        "median": 0.10753799999997682,
+        "p95": 0.168062999999961
+      }
+    },
+    {
+      "method": "random",
+      "episodes": 150,
+      "identified": 66,
+      "unresolved": 84,
+      "questions": {
+        "n": 150,
+        "median": 6,
+        "p95": 6
+      },
+      "solvedQuestions": {
+        "n": 66,
+        "median": 1,
+        "p95": 5
+      },
+      "selectionMs": {
+        "n": 655,
+        "median": 0.07592399999998634,
+        "p95": 0.16023699999993823
+      }
+    },
+    {
+      "method": "adaptive",
+      "episodes": 150,
+      "identified": 130,
+      "unresolved": 20,
+      "questions": {
+        "n": 150,
+        "median": 1,
+        "p95": 2
+      },
+      "solvedQuestions": {
+        "n": 130,
+        "median": 1,
+        "p95": 2
+      },
+      "selectionMs": {
+        "n": 210,
+        "median": 1.1526025000000004,
+        "p95": 9.710088000000042
+      }
+    }
+  ]
+}
