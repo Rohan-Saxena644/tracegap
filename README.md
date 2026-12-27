@@ -61,9 +61,9 @@ See [benchmarks](docs/BENCHMARKS.md) for timings, methodology, limits, and compa
 
 ## Demo and submission
 
-[Demo storyboard](demo/storyboard.md) · [Capture and verification commands](demo/recording-guide.md) · [Devpost draft](docs/DEVPOST.md) · [Current status](docs/PROJECT_STATUS.md)
+[Demo video](https://youtu.be/cxAkt-3uQ8s) · [Capture and verification commands](demo/recording-guide.md) · [Devpost submission text](docs/DEVPOST.md) · [Project status](docs/PROJECT_STATUS.md)
 
-The production bundle passed DOM interaction checks. Browser verification, screenshots, and video require a desktop run with a working local listener and Chromium. Source hosting and deployment are pending authorization.
+The production bundle passed DOM interaction checks. Run `bash demo/finish.sh` on a desktop with Chromium and FFmpeg to capture browser footage and screenshots and run Playwright. Source is hosted in the [TraceGap repository](https://github.com/Rohan-Saxena644/tracegap). The repository includes the Vercel static build configuration.
 
 ## Learn the implementation
 

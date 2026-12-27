@@ -4,6 +4,10 @@
 
 **Track** · AI + Education
 
+**Short description** · TraceGap helps programming students test their understanding by predicting algorithm execution. It uses local machine learning and executable misconception models to diagnose divergence, generate counterexamples, and choose follow-up questions.
+
+**Source repository** · [Rohan-Saxena644/tracegap](https://github.com/Rohan-Saxena644/tracegap)
+
 ## Inspiration
 
 A student can get working code from an AI assistant and pass the tests while still holding the wrong mental model of its execution. Passing the test answers whether the program worked on tested inputs. TraceGap also asks the learner to forecast the next state and check their reasoning against the program.
@@ -46,9 +50,11 @@ Open the application, choose **Load guided example**, and click **Run prediction
 
 ## Submission checklist
 
-- Supply a publicly viewable source URL and a static deployment URL.
-- Attach the captures from `demo/assets` after the browser run.
-- Upload the verified silent MP4 through the team’s approved account and paste its public video link.
-- List each team member, select AI + Education, and verify the published links while signed out.
+- Open the [event page](https://forgehacks-december-2026.devpost.com/), create the submission, and enter **TraceGap** and the short description above. List everyone on the team and choose **AI + Education**.
+- Paste the source repository URL and the project description. Confirm the repository opens in a signed-out browser.
+- Upload `demo/tracegap.mp4` to [YouTube Studio](https://studio.youtube.com/) as **Public** after capture and verification. If browser capture is unavailable, use the verified `release/tracegap-execution-walkthrough.mp4`, which presents recorded engine outputs and captions. Use **TraceGap | ForgeHacks December 2026 demo** as the video title. Paste the watch URL in Devpost and test it while signed out.
+- Attach `demo/assets/arena.png` and `demo/assets/laboratory.png` when available. The [architecture diagram](architecture.svg) is also ready.
+- Optionally import the repository on [Vercel](https://vercel.com/new) and deploy. The checked-in Vite configuration builds with `npm run build` and serves `dist`. Open the deployed app in a signed-out browser and run the guided binary-search session before adding its URL to the submission.
+- Submit the completed entry before **10:30 PM IST**. The [event requirements](https://forgehacks-december-2026.devpost.com/#requirements) require accessible source and a public video of three minutes or less. Screenshots, architecture, or a deployment link are recommended. If deployment is still processing, submit once the required links are live.
 
 Submission closes December 27 at noon EST, equivalent to 10:30 PM IST. The team’s target is December 27 at 5:00 PM IST. [Official rules](https://forgehacks-december-2026.devpost.com/rules)

@@ -1,4 +1,4 @@
-# Project status · December 25, 2026
+# Project status · December 28, 2026
 
 ## Implemented and verified locally
 
@@ -24,15 +24,18 @@ Prediction feedback now shows the observed value after a correct answer and offe
 
 The production-bundle checks cover continuing from a transfer check, changing the Arena hypothesis after a diagnosis, returning to its witness, and jumping to an unsorted-input rejection. The browser test's edited-target assertion now reads the displayed input value directly.
 
-## Remaining work
+## Submission and follow-up
 
+- [x] Push the application source to GitHub. Local `main` matches the recorded `origin/main` at `f92bca1`.
+- [x] Re-run the nine core tests, production build and production-bundle DOM checks for submission.
+- [x] Verify a 114-second, 1920 × 1080 fallback walkthrough using outputs from actual execution and local inference. FFprobe reports one video stream with no audio. The file is `release/tracegap-execution-walkthrough.mp4`.
 - [ ] Run the four browser tests on the desktop and review the mobile, keyboard, and replay interactions.
-- [ ] Record the screenshots and 170-second silent MP4, then review the subtitles and FFprobe output.
-- [ ] Push the initial commit to the GitHub repository created by the project owner, then deploy the static bundle.
-- [ ] Publish the approved video and submit Devpost using working public links.
+- [ ] Capture browser screenshots and the 170-second live app recording with `bash demo/finish.sh`.
+- [ ] Optionally deploy the production bundle through the project owner's hosting account.
+- [x] Publish the [demo video](https://youtu.be/cxAkt-3uQ8s) and submit TraceGap to ForgeHacks. The owner confirmed submission before the deadline.
 
-The managed workspace has an empty read-only `.git` directory. `git rev-parse HEAD` failed and no revision was reported. This session could not resolve github.com. Both the HTTP listener and Chromium startup were denied with permission errors, and Firefox headless also failed to start. The bundled client and search logic passed under jsdom, which does not verify real browser rendering or worker scheduling. No screenshots, video, deployment, or public links were verified here.
+The managed session could not open a local listener or launch Chromium. The bundled client and search logic passed under jsdom. Browser rendering and dedicated-worker scheduling still need a desktop check. The fallback MP4 visualizes recorded engine outputs with captions. The desktop command records the actual browser interaction.
 
-On the desktop, use the commands in [the recording guide](../demo/recording-guide.md). Initialize the checkout with `git init -b main`, stage the reviewed source, and create the initial commit. Reauthenticate GitHub if needed and push to the existing `Rohan-Saxena644/tracegap` repository. Import it into the authorized Vercel account or upload the static build to the team’s preferred static host. Publish the video to the approved account and follow [the Devpost checklist](DEVPOST.md).
+The [recording guide](../demo/recording-guide.md) preserves the desktop capture procedure. The [Devpost text](DEVPOST.md) records the submission materials.
 
-Keep scope on submission readiness. Free-text classification is limited by the synthetic corpus. The sorted-input prerequisite is presented as a distinct Arena experiment. A student study and broader model evaluation are future work.
+Free-text classification is limited by the synthetic corpus. The sorted-input prerequisite is presented as a distinct Arena experiment. A student study and broader model evaluation are future work.
